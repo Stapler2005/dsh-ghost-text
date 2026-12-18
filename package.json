@@ -3,6 +3,14 @@
   "version": "1.3.1",
   "description": "DSH Ghost Text | 让小幽灵住进 DeepSeek Harness 的输入框 (｡･ω･｡) 预测下一句，续写半句话，Tab 采纳。",
   "author": "Stapler2005",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stapler2005/dsh-ghost-text.git"
+  },
+  "homepage": "https://github.com/Stapler2005/dsh-ghost-text#readme",
+  "bugs": {
+    "url": "https://github.com/Stapler2005/dsh-ghost-text/issues"
+  },
   "license": "MIT",
   "type": "module",
   "keywords": [
