@@ -1,0 +1,9 @@
+node_modules/
+*.tgz
+*.log
+.env*
+.DS_Store
+coverage/
+test-results/
+playwright-report/
+Thumbs.db

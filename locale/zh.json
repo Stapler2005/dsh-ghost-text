@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "幽灵补全 · Ghost Text",
+    "description": "在输入框中预测下一句或补全半句话。单独关闭预测的思考，Tab 采纳，Esc 取消。"
+  }
+}
