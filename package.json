@@ -1,7 +1,7 @@
 {
   "name": "dsh-ghost-text",
-  "version": "1.3.0",
-  "description": "DSH Ghost Text | 中文下一句预测和停顿续写，Tab 采纳、Esc 收起，复用 DSH 模型。",
+  "version": "1.3.1",
+  "description": "DSH Ghost Text | 让小幽灵住进 DeepSeek Harness 的输入框 (｡･ω･｡) 预测下一句，续写半句话，Tab 采纳。",
   "author": "Stapler2005",
   "license": "MIT",
   "type": "module",
@@ -57,7 +57,7 @@
     "catalog": {
       "category": "ui",
       "summary": {
-        "zh": "在输入框中预测下一句或补全半句话。单独关闭预测的思考，Tab 采纳，Esc 取消。",
+        "zh": "写到一半，下一句交给小幽灵猜猜看 (｡･ω･｡) 灰字预览，Tab 采纳，Esc 收起。",
         "en": "Predict the next message or finish a draft. Non-thinking calls, Tab to accept, Esc to dismiss."
       }
     }

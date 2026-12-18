@@ -330,14 +330,21 @@ window.__ModuleLoader__.load({
           const finished = priorRun && !busy
           const now = valid()
           if (!force && !changed && !changedConfig && priorRun === busy && now === cursorOK) return
-          if (busy || changedConfig) { reset(); pendingNext = false; suppress = null }
-          if (finished && !d && cfg.mode !== 'off') { pendingNext = true; suppress = null }
+          if (busy || changedConfig) reset()
+          if (busy || cfg.mode === 'off') { pendingNext = false; suppress = null }
           if (changed) {
             suppress = null
             pendingNext = false
             if (!d || !matches[index]?.startsWith(d)) { matches = []; index = 0 }
           }
-          if (changedConfig && !d && cfg.mode !== 'off' && options.mode === 'off') pendingNext = true
+          if (!busy && !d && cfg.mode !== 'off') {
+            if (finished || options.mode === 'off') { pendingNext = true; suppress = null }
+            else if (changedConfig && suppress !== d) {
+              // The settings panel owns focus. Keep one retry pending until the editor is ready.
+              const before = dailyLimit(options), after = dailyLimit(cfg)
+              if (before !== 'unlimited' && (after === 'unlimited' || after > before)) pendingNext = true
+            }
+          }
           options = cfg
           priorRun = busy
           cursorOK = now
